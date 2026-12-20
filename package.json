@@ -3,9 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
-    "dev": "eleventy --serve --watch",
-    "start": "eleventy --serve --watch"
+    "build": "npm --prefix website ci && npm --prefix website run build && npm --prefix website test && node scripts/export-site.mjs",
+    "test": "npm --prefix website test",
+    "preview": "npm --prefix website run preview -- equipmentsfinance.com",
+    "legacy:build": "eleventy",
+    "legacy:dev": "eleventy --serve --watch"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.2"

@@ -1,0 +1,75 @@
+{
+  "key": "equipment",
+  "name": "Equipments Finance",
+  "domain": "equipmentsfinance.com",
+  "title": "Equipment Financing for Small Businesses",
+  "eyebrow": "Equipment financing",
+  "line1": "Get the equipment",
+  "line2": "to take on more.",
+  "sub": "Find funding for a new truck, a replacement machine, or the tools you need for your next contract.",
+  "why": "What does waiting cost your business?",
+  "example": "A replacement excavator can put a crew back on a job. A lower monthly payment won’t help if delivery comes after the contract deadline.",
+  "tip": "Compare the total cost of ownership with the cost of renting through the end of the project. Include delivery, setup, maintenance and the cash due up front.",
+  "options": "What are you putting to work?",
+  "products": [
+    [
+      "Trucks & Trailers",
+      "/trucks-trailers/",
+      "Add a route or replace a truck that’s costing you time in the shop.",
+      "Truck"
+    ],
+    [
+      "Construction",
+      "/construction-equipment/",
+      "Plan for loaders, excavators, and attachments before your crew starts.",
+      "HardHat"
+    ],
+    [
+      "Medical Equipment",
+      "/medical-equipment/",
+      "Budget for installation and training alongside the price of the machine.",
+      "Stethoscope"
+    ],
+    [
+      "Farm Machinery",
+      "/agricultural-machinery/",
+      "Compare the purchase schedule with planting and harvest income.",
+      "Tractor"
+    ]
+  ],
+  "faq": [
+    "Can I start without a final equipment quote?",
+    "Yes. Choose the closest range for now. Before comparing offers, get an itemized quote that includes delivery, installation and any trade-in allowance."
+  ],
+  "email": "info@equipmentsfinance.com",
+  "address": "1105 Stonewall St. 501 A-2, Garland, TX",
+  "links": [
+    [
+      "All services",
+      "/services/"
+    ],
+    [
+      "Restaurant equipment",
+      "/restaurant-equipment/"
+    ],
+    [
+      "Office equipment",
+      "/office-equipment/"
+    ],
+    [
+      "About us",
+      "/about-us/"
+    ],
+    [
+      "Privacy policy",
+      "/privacy-policy/"
+    ],
+    [
+      "Terms of service",
+      "/terms-of-service/"
+    ]
+  ],
+  "contact": "/contact-us/",
+  "apply": "/credit-application/",
+  "blog": "/blog/"
+}
