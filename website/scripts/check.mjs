@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import assert from 'node:assert/strict'
 const reviews = JSON.parse(readFileSync('src/reviews.json', 'utf8'))
-const expected = [
+const values = [
   '0:10000',
   '10000:20000',
   '20000:50000',
@@ -9,7 +9,8 @@ const expected = [
   '100000:150000',
   '150000:300000',
   '300000+',
-].map(
+]
+const expected = values.map(
   (amount) =>
     'https://path.wiselending.io/business-loan-w-lfr/?v=0000&aid=182&sub1=18207&business_loan_amount=' +
     amount,
@@ -55,8 +56,8 @@ for (const key of readdirSync('sites').filter((n) => !n.startsWith('.'))) {
       )
       assert(links.includes('https://wiselending.io/'), name)
       assert.deepEqual(
-        links.filter((s) => s.startsWith('https://path.wiselending.io/')),
-        expected,
+        links.filter((s) => s.includes('business_loan_amount=')),
+        path === '/' ? values.map((v) => b.homepageFundingUrl + '&business_loan_amount=' + v) : expected,
         name,
       )
     }

@@ -194,7 +194,7 @@ function Footer() {
     </footer>
   )
 }
-function Hero() {
+function Hero({ homepage }: { homepage: boolean }) {
   const { brand: b } = useContext(Context)
   return (
     <section className="intro">
@@ -219,7 +219,7 @@ function Hero() {
           </h1>
           <p>{b.sub}</p>
         </div>
-        <Funding />
+        <Funding homepageUrl={homepage ? b.homepageFundingUrl : undefined} />
         <div className="portrait">
           <div className="photo" aria-hidden="true" />
           <svg
@@ -327,7 +327,7 @@ function Options() {
     </section>
   )
 }
-function Home() {
+function Home({ homepage }: { homepage: boolean }) {
   const { brand: b } = useContext(Context)
   const steps = [
     [
@@ -360,7 +360,7 @@ function Home() {
   ]
   return (
     <>
-      <Hero />
+      <Hero homepage={homepage} />
       <Reviews />
       <Options />
       <section id="advantages" className="story">
@@ -554,7 +554,7 @@ export default function App({ site, path }: { site: Site; path: string }) {
       <Header home={home} />
       <main id="main">
         {home ? (
-          <Home />
+          <Home homepage={path === '/'} />
         ) : page.kind === 'contact' ? (
           <Contact page={page} />
         ) : page.kind === 'blog' ? (

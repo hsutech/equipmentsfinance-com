@@ -12,7 +12,8 @@ export const amounts = [
 // Preserve the exact value syntax of the application URL, including its final literal plus.
 export const destination =
   'https://path.wiselending.io/business-loan-w-lfr/?v=0000&aid=182&sub1=18207&business_loan_amount='
-export default function Funding() {
+export default function Funding({ homepageUrl }: { homepageUrl?: string }) {
+  const prefix = homepageUrl ? homepageUrl + '&business_loan_amount=' : destination
   return (
     <section className="finder" id="finder" aria-label="Choose a funding amount">
       <h2>How much do you need?</h2>
@@ -20,7 +21,7 @@ export default function Funding() {
         {amounts.map(([label, value]) => (
           <a
             key={value}
-            href={destination + value}
+            href={prefix + value}
             rel="sponsored nofollow"
             aria-label={label + ' — open partner application'}
           >

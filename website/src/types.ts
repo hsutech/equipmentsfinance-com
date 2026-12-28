@@ -3,6 +3,7 @@ export type Brand = {
   key: string
   name: string
   domain: string
+  homepageFundingUrl: string
   title: string
   eyebrow: string
   line1: string
